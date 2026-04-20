@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "Обробка зображень _15705661"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/dankoko/Desktop/Обробка зображень ",
+      "program": "/Users/dankoko/Desktop/Обробка зображень /build/Debug/outDebug"
+    }
+  ]
+}
